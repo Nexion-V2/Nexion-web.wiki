@@ -18,15 +18,6 @@ To create an intelligent and efficient digital learning platform that combines c
 | Hosting | Local (Dev) – Cloud planned |
 | Version Control | GitHub + Trello for planning |
 
-## Sidebar Navigation
-- [Phase 1 — Core Setup](#API-Documentation-(Base))
-- [Phase 2 — Messaging System](#phase-2-—-messaging-system-)
-- [Phase 3 — Classroom System](#phase-3-—-classroom-system-)
-- [Phase 4 — Calendar & Productivity](#phase-4-—-calendar--productivity-)
-- [Phase 5 — AI & Bots](#phase-5-—-ai--bots-)
-- [Phase 6 — Backend & System Integration](#phase-6-—-backend--system-integration-)
-- [Phase 7 — General System Settings](#phase-7-—-general-system-settings-)
-
 ---
 
 # 📅 Nexion Project Roadmap
